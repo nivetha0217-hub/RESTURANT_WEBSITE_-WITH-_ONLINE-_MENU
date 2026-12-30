@@ -1,0 +1,76 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boo's Paradise </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Boo's Paradise</a>
+    <button id="navToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#book">Book a Table</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Fresh Indian food, cooked to order</h1>
+    <p>Family recipes, slow-cooked gravies and hot tandoor breads.</p>
+    <a href="#menu" class="btn">View Menu</a>
+  </section>
+
+  <main>
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search dishes..." aria-label="Search dishes">
+        <label><input type="checkbox" id="vegOnly"> Veg only</label>
+      </div>
+      <div id="filters" class="filters"></div>
+      <div id="menuGrid" class="grid"></div>
+    </section>
+
+    <section id="order">
+      <h2>Your Order</h2>
+      <ul id="cart"></ul>
+      <p class="total">Total: <strong id="total">₹0</strong></p>
+      <button class="btn" id="whatsapp">Send Order on WhatsApp</button>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Boo's Paradise is a family-run kitchen. We grind our masalas in-house and buy vegetables fresh every morning.</p>
+    </section>
+
+    <section id="book">
+      <h2>Book a Table</h2>
+      <form id="bookingForm">
+        <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+        <input type="tel" name="phone" placeholder="10-digit phone number" aria-label="Phone number" pattern="[0-9]{10}" required>
+        <input type="date" name="date" id="date" aria-label="Date" required>
+        <input type="time" name="time" min="11:00" max="22:30" aria-label="Time" required>
+        <input type="number" name="guests" min="1" max="20" placeholder="Guests" aria-label="Guests" required>
+        <button type="submit" class="btn">Request Booking</button>
+      </form>
+      <p id="bookingMsg" role="status"></p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Visit Us</h2>
+    <p>12 MG Road, Your City</p>
+    <p>Phone: +91 00000 00000 | Email: hello@example.com</p>
+    <p>Open daily, 11 AM – 11 PM</p>
+    <p>© <span id="year"></span> Boo's Paradise</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
